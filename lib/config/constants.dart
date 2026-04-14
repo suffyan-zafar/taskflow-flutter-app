@@ -1,6 +1,6 @@
 class ApiConstants {
   // Update this to your backend URL
-  static const String baseUrl = 'http://10.0.2.2:7001/api'; // Android emulator
+  static const String baseUrl = 'https://localhost:7173/api'; // Android emulator
   // static const String baseUrl = 'http://localhost:7001/api'; // iOS simulator
   // static const String baseUrl = 'http://your-api-url.com/api'; // Production
 
